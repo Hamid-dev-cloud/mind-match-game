@@ -1,16 +1,75 @@
-# React + Vite
+# 🧠 Mind Match – Memory Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive Memory Matching Game built with **React**, **Vite**, and **Mantine UI**.
 
-Currently, two official plugins are available:
+Test your memory, find matching pairs, and complete the game with the fewest moves!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎮 Features
 
-## React Compiler
+- 🃏 Interactive memory cards
+- 🔀 Random card shuffling
+- 🧩 Automatic matching detection
+- 🔄 Restart game functionality
+- 🔢 Move counter
+- 🏆 Winning screen with congratulations message
+- 📱 Responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- Mantine UI
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Game Preview
+
+<!-- Add your game screenshot here -->
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Hamid-dev-cloud/mind-match-game.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd mind-match-game
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 🎯 How to Play
+
+1. Click on a card to reveal its image.
+2. Select another card.
+3. Find two matching images.
+4. Match all pairs to win the game!
+5. Try to complete the game using fewer moves.
+
+## 👨‍💻 Developer
+
+**Hamid**
+
+GitHub: [Hamid-dev-cloud](https://github.com/Hamid-dev-cloud)
+
+## 📄 License
+
+This project is open-source and available for learning and educational purposes.

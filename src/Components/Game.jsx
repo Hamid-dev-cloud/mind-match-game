@@ -1,27 +1,27 @@
 import React, { useEffect, useState } from 'react'
 import { Container, Card, Image, SimpleGrid,Badge, AspectRatio,Center,Button, Paper,Group, Title, Text } from '@mantine/core'
 
+const imageBase = import.meta.env.BASE_URL;
 const cardImages = [
-    {'name': 'photo1' ,'src': '/images/photo (1).png'},
-    {'name': 'photo2' ,'src': '/images/photo (15).png'},
-    {'name': 'photo3' ,'src': '/images/photo (16).png'},
-    {'name': 'photo4' ,'src': '/images/photo (17).png'},
-    {'name': 'photo5' ,'src': '/images/photo (18).png'},
-    {'name': 'photo6' ,'src': '/images/photo (19).png'},
-    {'name': 'photo7' ,'src': '/images/photo (20).png'},
-    {'name': 'photo8' ,'src': '/images/photo (21).png'},
-    {'name': 'photo9' ,'src': '/images/photo (22).png'},
-    {'name': 'photo10' ,'src': '/images/photo (23).png'},
-    {'name': 'photo11' ,'src': '/images/photo (24).png'},
-    {'name': 'photo12' ,'src': '/images/photo (25).png'},
-    {'name': 'photo14' ,'src': '/images/photo (26).png'},
-    {'name': 'photo15' ,'src': '/images/photo (27).png'},
-    {'name': 'photo16' ,'src': '/images/photo (28).png'},
-    {'name': 'photo17' ,'src': '/images/photo (29).png'},
-    {'name': 'photo18' ,'src': '/images/photo (30).png'},
-    {'name': 'photo19' ,'src': '/images/photo (31).png'},
-]
-
+  { name: 'photo1', src: `${imageBase}images/photo (1).png` },
+  { name: 'photo2', src: `${imageBase}images/photo (15).png` },
+  { name: 'photo3', src: `${imageBase}images/photo (16).png` },
+  { name: 'photo4', src: `${imageBase}images/photo (17).png` },
+  { name: 'photo5', src: `${imageBase}images/photo (18).png` },
+  { name: 'photo6', src: `${imageBase}images/photo (19).png` },
+  { name: 'photo7', src: `${imageBase}images/photo (20).png` },
+  { name: 'photo8', src: `${imageBase}images/photo (21).png` },
+  { name: 'photo9', src: `${imageBase}images/photo (22).png` },
+  { name: 'photo10', src: `${imageBase}images/photo (23).png` },
+  { name: 'photo11', src: `${imageBase}images/photo (24).png` },
+  { name: 'photo12', src: `${imageBase}images/photo (25).png` },
+  { name: 'photo14', src: `${imageBase}images/photo (26).png` },
+  { name: 'photo15', src: `${imageBase}images/photo (27).png` },
+  { name: 'photo16', src: `${imageBase}images/photo (28).png` },
+  { name: 'photo17', src: `${imageBase}images/photo (29).png` },
+  { name: 'photo18', src: `${imageBase}images/photo (30).png` },
+  { name: 'photo19', src: `${imageBase}images/photo (31).png` },
+];
 export default function Game() {
 
   const image = '/public/images/photo (14).png';

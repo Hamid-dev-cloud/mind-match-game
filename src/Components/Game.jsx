@@ -36,7 +36,13 @@ export default function Game() {
   const [turn , setTurn ] = useState(0);
   const [isChecked , setIsChecked] = useState(false)
 
-
+  
+  useEffect(() => {
+  cardImages.forEach((item) => {
+    const img = new window.Image();
+    img.src = item.src;
+  });
+  }, []);
 
 
   const beginGame = () => {

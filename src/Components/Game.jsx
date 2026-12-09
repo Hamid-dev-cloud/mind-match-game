@@ -2,24 +2,24 @@ import React, { useEffect, useState } from 'react'
 import { Container, Card, Image, SimpleGrid,Badge, AspectRatio,Center,Button, Paper,Group, Title, Text } from '@mantine/core'
 
 const cardImages = [
-    {'name': 'photo1' ,'src': '/public/images/photo (1).png'},
-    {'name': 'photo2' ,'src': '/public/images/photo (15).png'},
-    {'name': 'photo3' ,'src': '/public/images/photo (16).png'},
-    {'name': 'photo4' ,'src': '/public/images/photo (17).png'},
-    {'name': 'photo5' ,'src': '/public/images/photo (18).png'},
-    {'name': 'photo6' ,'src': '/public/images/photo (19).png'},
-    {'name': 'photo7' ,'src': '/public/images/photo (20).png'},
-    {'name': 'photo8' ,'src': '/public/images/photo (21).png'},
-    {'name': 'photo9' ,'src': '/public/images/photo (22).png'},
-    {'name': 'photo10' ,'src': '/public/images/photo (23).png'},
-    {'name': 'photo11' ,'src': '/public/images/photo (24).png'},
-    {'name': 'photo12' ,'src': '/public/images/photo (25).png'},
-    {'name': 'photo14' ,'src': '/public/images/photo (26).png'},
-    {'name': 'photo15' ,'src': '/public/images/photo (27).png'},
-    {'name': 'photo16' ,'src': '/public/images/photo (28).png'},
-    {'name': 'photo17' ,'src': '/public/images/photo (29).png'},
-    {'name': 'photo18' ,'src': '/public/images/photo (30).png'},
-    {'name': 'photo19' ,'src': '/public/images/photo (31).png'},
+    {'name': 'photo1' ,'src': '/images/photo (1).png'},
+    {'name': 'photo2' ,'src': '/images/photo (15).png'},
+    {'name': 'photo3' ,'src': '/images/photo (16).png'},
+    {'name': 'photo4' ,'src': '/images/photo (17).png'},
+    {'name': 'photo5' ,'src': '/images/photo (18).png'},
+    {'name': 'photo6' ,'src': '/images/photo (19).png'},
+    {'name': 'photo7' ,'src': '/images/photo (20).png'},
+    {'name': 'photo8' ,'src': '/images/photo (21).png'},
+    {'name': 'photo9' ,'src': '/images/photo (22).png'},
+    {'name': 'photo10' ,'src': '/images/photo (23).png'},
+    {'name': 'photo11' ,'src': '/images/photo (24).png'},
+    {'name': 'photo12' ,'src': '/images/photo (25).png'},
+    {'name': 'photo14' ,'src': '/images/photo (26).png'},
+    {'name': 'photo15' ,'src': '/images/photo (27).png'},
+    {'name': 'photo16' ,'src': '/images/photo (28).png'},
+    {'name': 'photo17' ,'src': '/images/photo (29).png'},
+    {'name': 'photo18' ,'src': '/images/photo (30).png'},
+    {'name': 'photo19' ,'src': '/images/photo (31).png'},
 ]
 
 export default function Game() {
@@ -263,7 +263,7 @@ export default function Game() {
        p={'md'}
        radius=''
        m={'sm'}
-       cols={{base: 4, sm: 9}} spacing={'md'}>
+       cols={{base: 3, sm: 4, md: 6, lg: 9}} spacing={'md'}>
        {card.map((card) => {
           const isReveal = card.isFlipped || card.isMatched;
           return (

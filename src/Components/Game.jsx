@@ -22,9 +22,15 @@ const cardImages = [
   { name: 'photo18', src: `${imageBase}images/photo (30).png` },
   { name: 'photo19', src: `${imageBase}images/photo (31).png` },
 ];
-export default function Game() {
 
-  const image = '/public/images/photo (14).png';
+console.log('BASE URL:', imageBase);
+console.log('IMAGE URL:', cardImages[0].src);
+
+
+
+export default function Game() {
+  
+  const image = `${imageBase}images/photo (14).png`;
   const [card, setCard] = useState([]);
   const [selectCard, setSelectCard] = useState([]);
   const [turn , setTurn ] = useState(0);
@@ -291,23 +297,17 @@ export default function Game() {
                 {isReveal ? (
                    <Image 
                    src={card.src}
-                    
-                    fit="cover"
+                   w={'100%'}
+                   h={'100%'}
+                   fit="cover"
                   />
                 ) : (
-                   <Card
-                   p={0}
-                   h={'100%'}
-                   w={'100%'}
-                   >
                    <Image 
                    src={image}
-                   p={0}
                    w={'100%'}
                    h={'100%'}
                    fit='cover'
                   />
-                   </Card>
               )
               
                 }
